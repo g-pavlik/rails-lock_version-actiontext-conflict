@@ -65,6 +65,6 @@ class NotesController < ApplicationController
 
     # Only allow a list of trusted parameters through.
     def note_params
-      params.expect(note: [ :title ])
+      params.expect(note: [ :title, :lock_version, :content ])
     end
 end

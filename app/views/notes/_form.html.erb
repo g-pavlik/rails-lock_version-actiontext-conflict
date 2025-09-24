@@ -11,9 +11,16 @@
     </div>
   <% end %>
 
+  <%= form.hidden_field :lock_version %>
+
   <div>
     <%= form.label :title, style: "display: block" %>
     <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.label :content, style: "display: block" %>
+    <%= form.rich_textarea :content %>
   </div>
 
   <div>
