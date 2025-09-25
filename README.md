@@ -1,24 +1,22 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This repo is a clean rails (8.0.2.1) showcasing a bug. 
+Clone it to reproduce, or follow the steps below to create it from scratch
 
-Things you may want to cover:
+Setup: 
+``` 
+gem install rails -v 8.0.2.1
+rails new test_rails_8.0.2.1
+cd test_rails_8.0.2.1
+bin/rails action_text:install
+bin/rails generate scaffold Note title:string lock_version:integer
+```
 
-* Ruby version
+Add rich_text and optimistic locking to the Note model:
+https://github.com/g-pavlik/rails-lock_version-actiontext-conflict/commit/cb8fa388d2a68004af75cd4f4ac9c1e163f4b683
 
-* System dependencies
+Add Background jobs (in my case solid_queue for simplicity)
+https://github.com/g-pavlik/rails-lock_version-actiontext-conflict/commit/3b4a9afae3a9f018923a98d100448570fce43d36
 
-* Configuration
 
-* Database creation
 
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
